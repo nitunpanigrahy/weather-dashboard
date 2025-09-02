@@ -1,0 +1,11 @@
+node_modules/
+
+dist/
+.vite/
+
+# OS / editor
+.DS_Store
+*.log
+
+# env (DO NOT COMMIT KEYS)
+.env
